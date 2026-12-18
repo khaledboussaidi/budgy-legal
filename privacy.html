@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budgy — Politique de confidentialité</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #1f2937; }
+    h1, h2 { line-height: 1.2; }
+    a { color: #2563eb; }
+    footer { margin-top: 3rem; font-size: .9rem; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <h1>Politique de confidentialité — Budgy</h1>
+  <p>Dernière mise à jour : 18 décembre 2026</p>
+
+  <h2>1. Qui sommes-nous ?</h2>
+  <p>Budgy est une application personnelle de suivi de comptes bancaires. Elle est utilisée par une seule personne (son propriétaire) et fonctionne sur un serveur privé auto-hébergé. Elle n'est pas ouverte au public et ne propose aucun service à des tiers.</p>
+
+  <h2>2. Quelles données sont traitées ?</h2>
+  <p>Pour afficher les comptes et les dépenses, Budgy lit, en <strong>lecture seule</strong>, les données suivantes auprès de vos banques via Enable Banking :</p>
+  <ul>
+    <li>le nom du titulaire du compte ;</li>
+    <li>les identifiants de comptes et banques (IBAN, nom de la banque) ;</li>
+    <li>les soldes des comptes ;</li>
+    <li>l'historique des transactions (date, montant, libellé, contrepartie).</li>
+  </ul>
+  <p>Budgy ne lit pas vos identifiants bancaires et ne peut pas initier de paiement ou de virement (accès lecture seule, DSP2 AIS).</p>
+
+  <h2>3. Pourquoi ces données sont-elles utilisées ?</h2>
+  <p>Uniquement pour vous montrer vos dépenses, vos budgets, vos abonnements et vos alertes. Budgy n'utilise pas vos données à des fins publicitaires, de profilage ou de revente.</p>
+
+  <h2>4. Où sont stockées les données ?</h2>
+  <p>Les données sont stockées dans une base SQLite locale, sur le serveur privé du propriétaire de l'application. Elles ne sont envoyées à aucun autre service, sauf :</p>
+  <ul>
+    <li>Enable Banking, pour récupérer les données bancaires avec votre consentement ;</li>
+    <li>un service de notification (ntfy ou Telegram), si vous l'avez activé, pour envoyer vos alertes de budget.</li>
+  </ul>
+  <p>Aucune donnée n'est partagée avec des tiers.</p>
+
+  <h2>5. Combien de temps les données sont-elles conservées ?</h2>
+  <p>Les données restent sur votre serveur tant que vous les conservez. Vous pouvez les supprimer à tout moment en supprimant le fichier de base de données de l'application ou en révoquant l'accès dans le portail Enable Banking.</p>
+
+  <h2>6. Vos droits</h2>
+  <p>Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation et de portabilité de vos données. Comme vous êtes le seul utilisateur et le seul responsable du traitement, vous exercez ces droits directement sur votre serveur. Vous pouvez aussi révoquer le consentement bancaire à tout moment depuis le portail Enable Banking.</p>
+
+  <h2>7. Contact</h2>
+  <p>Pour toute question : <a href="mailto:khaled.boussaiidi@gmail.com">khaled.boussaiidi@gmail.com</a>.</p>
+
+  <footer><a href="./terms.html">Conditions d'utilisation</a></footer>
+</body>
+</html>
